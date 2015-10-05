@@ -11,19 +11,19 @@ Welcome to the jacky-advertiser-sdk-android wiki!
     * [Tracking Revenues](#tracking_revenue)
 * [Further information](#further_information)
 
-
 <a name="install"></a>
 ## Install the SDK
 ### Manual
 
 You can install the SDK manually. To make the integration easier for you, we provide an AAR file.
 
-
 #### Step 1: Download
 Download the latest [SDK archive ZIP](https://github.com/jackymedia/jacky-advertiser-sdk-android/archive/1.0.zip) and unzip it to an arbitrary location.
 
 #### Step 2: Add Jacky Advertiser AAR to project
 Open the folder that was unzipped and drag and drop the ```jackyadvertisersdk.aar``` into the ```libs``` directory of your project.
+![Advertiser AAR](wiki/images/advertiser_aar_drag_drop.png)
+
 
 <a name="integration"></a>
 ## Integration
