@@ -5,10 +5,10 @@ Welcome to the jacky-advertiser-sdk-android wiki!
 * [Integrate into your project](#integration)
 * [Test mode](#testmode)
 * [Tracking Events](#tracking)
+    * [Tracking Launch](#tracking_launch)
     * [Tracking User Registrations](#tracking_register)
-    * [Tracking In-App Purchases](#tracking_purchase)
-    * [Tracking Custom Events](#tracking_custom)
-* [Delegate](#delegate)
+    * [Tracking Purchases](#tracking_purchase)
+    * [Tracking Revenues](#tracking_revenues)
 * [Further information](#further_information)
 
 
