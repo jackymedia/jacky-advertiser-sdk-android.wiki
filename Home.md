@@ -8,7 +8,7 @@ Welcome to the jacky-advertiser-sdk-android wiki!
     * [Tracking Launch](#tracking_launch)
     * [Tracking User Registrations](#tracking_register)
     * [Tracking Purchases](#tracking_purchase)
-    * [Tracking Revenues](#tracking_revenues)
+    * [Tracking Revenues](#tracking_revenue)
 * [Further information](#further_information)
 
 
@@ -73,7 +73,7 @@ For this reason, the tracking API does not allow to pass completion blocks/callb
 **Please note: The SDK will detect if the user's app installation originates from the Jacky network (that is, if the user is coming from a Jacky ad). If this is not the case, event tracking is immediately disabled.**
 
 <a name="tracking_launch"></a>
-### Tracking launch
+### Tracking Launch
 ```java
 AdvertiserManager.getInstance().trackLaunch(new ApiListener() {
     @Override
@@ -110,7 +110,7 @@ AdvertiserManager.getInstance().trackRegister("123", "John Doe", new ApiListener
 This code should usually be called within the completion handler for successful registrations. The user ID can be an arbitrary ID string, as long as it is unique.
 
 <a name="tracking_purchase"></a>
-### Tracking In-App Billings
+### Tracking Purchases
 ```java
 AdvertiserManager.getInstance().trackPurchase(new BigDecimal("19.99"), "EUR", new ApiListener() {
     @Override
@@ -126,7 +126,7 @@ AdvertiserManager.getInstance().trackPurchase(new BigDecimal("19.99"), "EUR", ne
 ```
 
 <a name="tracking_revenue"></a>
-### Tracking revenues
+### Tracking Revenues
 ```java
 AdvertiserManager.getInstance().trackRevenue(new BigDecimal("0.99"), "EUR", "John Doe" new ApiListener() {
     @Override
