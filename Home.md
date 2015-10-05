@@ -141,10 +141,6 @@ AdvertiserManager.getInstance().trackRevenue(new BigDecimal("0.99"), "EUR", "Joh
 });
 ```
 
-The user info is optional and can contain any structure that can be [converted into valid JSON](https://developer.apple.com/library/ios/documentation/foundation/reference/nsjsonserialization_class/Reference/Reference.html).
-
-
-
 <a name="further_information"></a>
 ## Further information
 
