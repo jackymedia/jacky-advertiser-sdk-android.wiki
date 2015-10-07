@@ -47,6 +47,14 @@ dependencies {
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
 
+### Modify proguard.cfg(If you app has proguarad enabled.)
+```
+-dontwarn com.jackymedia.advertiser.**
+
+-keep class com.jackymedia.advertiser.** { *; }
+-keep interface com.jackymedia.advertiser.** { *; }
+```
+
 <a name="testmode"></a>
 ## Test mode
 
