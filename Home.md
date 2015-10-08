@@ -37,6 +37,7 @@ repositories {
 }
 
 dependencies {
+    compile 'com.android.support:appcompat-v7:22.2.0'
     compile 'com.google.android.gms:play-services-ads:7.8.0'
     compile(name:'jackyadvertisersdk-2.0.0', ext:'aar')
 }
