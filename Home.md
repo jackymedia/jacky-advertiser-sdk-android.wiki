@@ -1,4 +1,5 @@
 Welcome to the jacky-advertiser-sdk-android wiki!
+# Getting Started
 ## Table of Contents
 
 * [Install the SDK](#install)
